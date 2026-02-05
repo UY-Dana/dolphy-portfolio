@@ -1,6 +1,6 @@
-# Dolphy Studio Portfolio
+# Dana Uy - Personal Portfolio
 
-A creative portfolio website for Dolphy Studio showcasing work across three main categories: Graphics, Web/Apps, and Media.
+A creative personal portfolio website for Dana Uy showcasing work across three main categories: Graphics, Web/Apps, and Media. Features the Dolphy Studio brand as a reference to entrepreneurial work.
 
 ## Structure
 
@@ -17,10 +17,10 @@ A creative portfolio website for Dolphy Studio showcasing work across three main
 - Active state tracking for navigation items
 
 ### Main Sections
-1. **Hero** - Eye-catching introduction with gradient background
-2. **Categories** - Three main service areas with icons
-3. **Gallery** - Filterable project showcase
-4. **About** - Studio information and statistics
+1. **Hero** - Personal introduction with gradient background
+2. **Categories** - Three main expertise areas with icons
+3. **Portfolio** - Filterable project showcase
+4. **About** - Personal information and statistics
 5. **Contact** - Form and contact information
 6. **Footer** - Site map and social links
 
@@ -36,16 +36,18 @@ A creative portfolio website for Dolphy Studio showcasing work across three main
 - Card-based layout for projects
 - Hover effects and animations
 - Clean typography and spacing
-- Professional aesthetic suitable for creative work
+- Professional aesthetic suitable for job applications
 
 ## Usage for Development
 
-This framework serves as a starting point for your portfolio. To use it effectively:
+This framework serves as a starting point for your personal portfolio. To use it effectively:
 
 1. Replace placeholder images with your actual project screenshots
 2. Update project descriptions with details about your actual work
-3. Customize the color scheme to match your brand identity
+3. Customize the color scheme to match your personal brand identity
 4. Add your actual contact information
 5. Include links to live projects where applicable
+6. Update the About section with your personal story
+7. Reference your Dolphy Studio work appropriately
 
-The structure is designed to be easily extendable with additional sections or features as needed.
+The structure is designed to be easily extendable with additional sections or features as needed for job applications.

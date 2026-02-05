@@ -140,7 +140,7 @@ if (contactForm) {
         // Basic validation
         if (name && email && category && message) {
             // In a real implementation, you would send the data to a server here
-            alert(`Thank you ${name}! Your message has been received. We'll contact you at ${email} soon.`);
+            alert(`Thank you ${name}! Your message has been received. I'll contact you at ${email} soon.`);
             
             // Reset form
             contactForm.reset();

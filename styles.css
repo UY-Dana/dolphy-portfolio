@@ -203,6 +203,21 @@ p {
     margin-right: auto;
 }
 
+.hero-subtitle {
+    margin-top: 1.5rem;
+    font-size: 1.1rem;
+}
+
+.hero-subtitle a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.hero-subtitle a:hover {
+    text-decoration: underline;
+}
+
 .hero-btns {
     display: flex;
     gap: 1rem;
@@ -594,6 +609,15 @@ p {
     padding-top: 2rem;
     text-align: center;
     color: rgba(255, 255, 255, 0.7);
+}
+
+.footer-bottom a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.footer-bottom a:hover {
+    text-decoration: underline;
 }
 
 /* Modal */
