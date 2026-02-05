@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dolphy Studio | Creative Digital Agency</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>dolphy</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Transforming Ideas Into <span>Digital Experiences</span></h1>
+                <p>We craft stunning digital solutions that blend creativity with technology. Specializing in graphics, web applications, and media experiences.</p>
+                <div class="hero-btns">
+                    <a href="#work" class="btn btn-primary">Explore Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="work" class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Creative Domains</h2>
+                <p>Discover our diverse portfolio across three core areas of expertise</p>
+            </div>
+            <div class="category-grid">
+                <div class="category-card" data-category="graphics">
+                    <div class="category-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Graphics</h3>
+                    <p>Visual design, branding, illustration, and creative graphics that make your brand stand out.</p>
+                    <a href="#graphics" class="view-more">View Projects</a>
+                </div>
+                <div class="category-card" data-category="webapps">
+                    <div class="category-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web/Apps</h3>
+                    <p>Modern websites, web applications, and mobile interfaces built with cutting-edge technology.</p>
+                    <a href="#webapps" class="view-more">View Projects</a>
+                </div>
+                <div class="category-card" data-category="media">
+                    <div class="category-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Media</h3>
+                    <p>Video production, animation, multimedia experiences, and interactive content.</p>
+                    <a href="#media" class="view-more">View Projects</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Gallery Section -->
+    <section class="gallery">
+        <div class="container">
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="graphics">Graphics</button>
+                <button class="filter-btn" data-filter="webapps">Web/Apps</button>
+                <button class="filter-btn" data-filter="media">Media</button>
+            </div>
+            <div class="project-grid">
+                <!-- Graphics Projects -->
+                <div class="project-item" data-category="graphics">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Brand Identity Project">
+                        <div class="project-overlay">
+                            <h4>Brand Identity</h4>
+                            <p>Corporate branding solution</p>
+                            <a href="#project-details" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-item" data-category="graphics">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="UI Design Project">
+                        <div class="project-overlay">
+                            <h4>UI Design</h4>
+                            <p>Interface design for mobile app</p>
+                            <a href="#project-details" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Web/Apps Projects -->
+                <div class="project-item" data-category="webapps">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="E-commerce Website">
+                        <div class="project-overlay">
+                            <h4>E-commerce Platform</h4>
+                            <p>Custom online shopping experience</p>
+                            <a href="#project-details" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-item" data-category="webapps">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Dashboard Application">
+                        <div class="project-overlay">
+                            <h4>Analytics Dashboard</h4>
+                            <p>Data visualization platform</p>
+                            <a href="#project-details" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Media Projects -->
+                <div class="project-item" data-category="media">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1574717024456-7c5a1e3d3f5d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Video Production">
+                        <div class="project-overlay">
+                            <h4>Product Video</h4>
+                            <p>Promotional video content</p>
+                            <a href="#project-details" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-item" data-category="media">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Animation Project">
+                        <div class="project-overlay">
+                            <h4>Explainer Animation</h4>
+                            <p>Animated educational content</p>
+                            <a href="#project-details" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Dolphy Studio</h2>
+                    <p>We are a creative digital agency specializing in transforming ideas into impactful digital experiences. Our multidisciplinary approach combines design thinking with technical expertise to deliver solutions that exceed expectations.</p>
+                    <p>Founded with a passion for innovation, we bring together talented designers, developers, and creators to solve complex challenges and create meaningful connections between brands and their audiences.</p>
+                    <a href="#contact" class="btn btn-primary">Work With Us</a>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>50+</h3>
+                        <p>Projects Delivered</p>
+                    </div>
+                    <div class="stat">
+                        <h3>3</h3>
+                        <p>Core Expertise Areas</p>
+                    </div>
+                    <div class="stat">
+                        <h3>98%</h3>
+                        <p>Client Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Ready to bring your ideas to life? Let's discuss your next project.</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <h4>Email</h4>
+                        <p>hello@thedolphy.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Location</h4>
+                        <p>Toronto, Canada</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <h4>Phone</h4>
+                        <p>+1 (437) 460-6202</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="" disabled selected>I'm interested in...</option>
+                            <option value="graphics">Graphics Design</option>
+                            <option value="webapps">Web/App Development</option>
+                            <option value="media">Media Production</option>
+                            <option value="consultation">Consultation</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tell us about your project" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>dolphy</h3>
+                    <p>Transforming ideas into digital experiences</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-behance"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#work">Work</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#graphics">Graphics</a></li>
+                        <li><a href="#webapps">Web/Apps</a></li>
+                        <li><a href="#media">Media</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Dolphy Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="project-detail">
+                <div class="project-detail-img">
+                    <img src="" alt="">
+                </div>
+                <div class="project-detail-info">
+                    <h2>Project Title</h2>
+                    <p class="project-description">Detailed description of the project, including the technologies used, challenges faced, and solutions implemented.</p>
+                    <div class="project-meta">
+                        <div class="meta-item">
+                            <strong>Category:</strong> <span class="category-tag">Graphics</span>
+                        </div>
+                        <div class="meta-item">
+                            <strong>Technologies:</strong> <span class="tech-list">Figma, Adobe Creative Suite</span>
+                        </div>
+                        <div class="meta-item">
+                            <strong>Date:</strong> <span class="project-date">January 2026</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-primary">Visit Project</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
